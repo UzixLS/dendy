@@ -1,8 +1,8 @@
 ## Dendy
 Yet another Dendy (Famicom) clone - 8-bit home video game console
 
-[![photo](images/thumb.revA.webp)](images/revA.webp?raw=true)
-[![photo](images/thumb.revB.webp)](images/revB.webp?raw=true)
+[![photo](images/thumb.revA.webp)](images/revA.webp)
+[![photo](images/thumb.revB.webp)](images/revB.webp)
 
 [(more random photos there)](https://cloud.err200.net/index.php/s/73TR85tYZkMm8Ax?path=%2Fdendy)
 
